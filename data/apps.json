@@ -12,6 +12,7 @@
             "private_alternatives": [
                 { "id": "mailbox", "name": "mailbox.org" },
                 { "id": "proton_mail", "name": "Proton Mail" },
+                { "id": "ik-kmail", "name": "Infomaniak Mail" },
                 { "id": "forwardemail_net", "name": "Forward Email" },
                 { "id": "tuta_mail", "name": "Tuta Mail" },
                 { "id": "posteo", "name": "Posteo" },
@@ -238,6 +239,7 @@
             "private_alternatives": [
                 { "id": "apple_calendar", "name": "Apple Calendar" },
                 { "id": "proton_calendar", "name": "Proton Calendar" },
+                { "id": "ik-calendar", "name": "Infomaniak Calendar" },
                 { "id": "mailbox", "name": "mailbox.org" },
                 { "id": "tuta_calendar", "name": "Tuta Calendar" },
                 { "id": "nextcloud_calendar", "name": "Nextcloud Calendar" },
@@ -256,6 +258,7 @@
             "private_alternatives": [
                 { "id": "fossify_contacts", "name": "Fossify Contacts" },
                 { "id": "proton_mail", "name": "Proton Contacts" },
+                { "id": "ik-kcontacts", "name": "Infomaniak Contacts" },
                 { "id": "tuta_mail", "name": "Tuta Contacts" }
             ]
         },
@@ -397,7 +400,8 @@
                 { "id": "gamevox", "name": "GameVox" },
                 { "id": "stoat", "name": "Stoat" },
                 { "id": "fluxer", "name": "Fluxer" },
-                { "id": "mattermost", "name": "Mattermost" }
+                { "id": "mattermost", "name": "Mattermost" },
+                { "id": "ik-kchat", "name": "Infomaniak kChat" }
             ]
         },
         {
@@ -492,7 +496,8 @@
                 { "id": "adguard", "name": "AdGuard DNS" },
                 { "id": "quad9", "name": "Quad9 DNS" },
                 { "id": "mullvad_dns", "name": "Mullvad DNS" },
-                { "id": "opennic", "name": "OpenNIC" }
+                { "id": "opennic", "name": "OpenNIC" },
+                { "id": "ik-dns", "name": "Infomaniak DNS" }
             ]
         },
         {
@@ -575,6 +580,7 @@
                 { "id": "OpenOffice", "name": "OpenOffice" },
                 { "id": "CryptPad", "name": "CryptPad" },
                 { "id": "proton_docs", "name": "Proton Docs" },
+                { "id": "ik-ksuite", "name": "Infomaniak kSuite" },
                 { "id": "fileverse", "name": "Fileverse dDocs/dSheets" }
             ]
         },
@@ -591,7 +597,8 @@
                 { "id": "cloudflare", "name": "Cloudflare Registrar" },
                 { "id": "njalla", "name": "Njalla" },
                 { "id": "1984_hosting", "name": "1984 Hosting" },
-                { "id": "orangewebsite", "name": "OrangeWebsite" }
+                { "id": "orangewebsite", "name": "OrangeWebsite" },
+                { "id": "ik-hosting", "name": "Infomaniak Hosting" }
             ]
         },
         {
